@@ -11,3 +11,8 @@
  * License: GPL-2.0-or-later
  * Text Domain: game-info-card
  */
+
+// Stop if this file is opened directly
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
